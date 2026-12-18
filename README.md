@@ -44,23 +44,44 @@ Formação prática voltada para desenvolvedores que querem aplicar Inteligênci
 12. **Carreira e Entrevistas para Engenheiros de IA Aplicada**
     Otimização de LinkedIn, networking, marca pessoal, portfólio no GitHub, expectativas por nível, entrevistas de RH, negociação salarial, live coding, system design para sistemas de IA e diferenciação profissional.
 
+## Stack do repositório
+
+- **Linguagem:** TypeScript (ES Modules), executado com [`tsx`](https://github.com/privatenumber/tsx)
+- **Machine Learning no JavaScript:** TensorFlow.js (`@tensorflow/tfjs`)
+- **Runtime:** Node.js (LTS)
+
+## Progresso
+
+| Módulo | Pasta | Status |
+|---|---|:---:|
+| 01. Fundamentos de IA e LLMs | `modulo-01-fundamentos-ia-llms/` | 🟡 Em andamento |
+| 02 a 12 | — | ⏳ A iniciar |
+
 ## Organização do repositório
 
 ```
-├── modulo-01-fundamentos-ia-llms/
-├── .env
+├── modulo-01-fundamentos-ia-llms/   # Anotações e exercícios do módulo 1
+├── .env                              # Chaves de API (local, ignorado pelo Git)
 ├── .gitignore
 ├── package.json
 ├── tsconfig.json
 └── README.md
 ```
 
-Cada pasta `modulo-XX-*` reúne anotações, exercícios e projetos práticos referentes ao módulo correspondente. Novas pastas serão adicionadas conforme o avanço no curso.
+Cada pasta `modulo-XX-*` reúne anotações, exercícios e projetos práticos do módulo correspondente. Novas pastas são adicionadas conforme o curso avança.
 
 ## Configuração
+
+**Pré-requisito:** [Node.js](https://nodejs.org/) (versão LTS)
 
 ```bash
 npm install
 ```
 
-Preencha as variáveis de ambiente no arquivo `.env` (ignorado pelo Git) com suas chaves de API.
+Crie um arquivo `.env` na raiz (ele é ignorado pelo Git) com as chaves de API que forem necessárias para os exercícios.
+
+Para executar um arquivo TypeScript diretamente:
+
+```bash
+npx tsx modulo-01-fundamentos-ia-llms/<arquivo>.ts
+```
